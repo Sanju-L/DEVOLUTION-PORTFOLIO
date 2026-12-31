@@ -11,7 +11,11 @@
    ------------------------------------------------------------------------ */
 window.DEVOLUTION = {
   email: 'devolution.ssk@gmail.com',
-  whatsapp: '000000000000',                   // PLACEHOLDER — digits only, with country code
+  whatsapp: '919600621816',
+  phoneNumbers: [
+    { label: '+91 96006 21816', href: 'tel:+919600621816' },
+    { label: '+91 76039 48016', href: 'tel:+917603948016' }
+  ],
   location: 'Chennai, Tamil Nadu, India',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chennai%2C%20Tamil%20Nadu%2C%20India',
   formEndpoint: '',                           // e.g. 'https://formspree.io/f/xxxxxxx'
@@ -96,9 +100,9 @@ window.DEVOLUTION = {
 
   /* ---- Fill contact details from config ---- */
   const contactIcons = {
-    email: '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M5 13v24h8V20z"/><path fill="#34A853" d="M35 20v17h8V13z"/><path fill="#EA4335" d="M5 13 24 28l19-15-6-7-13 10L11 6z"/><path fill="#C5221F" d="m5 13 8 7v-8L11 6z"/><path fill="#FBBC04" d="m35 12 8 1-5-7-3 2z"/></svg>',
-    whatsapp: '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#25D366" d="M24 4a19 19 0 0 0-16.2 29L5 43l10.3-2.7A19 19 0 1 0 24 4Z"/><path fill="#fff" d="M33.8 28.6c-.5-.3-3-1.5-3.5-1.7-.5-.2-.8-.3-1.1.3-.3.5-1.3 1.7-1.6 2-.3.3-.6.4-1.1.1-.5-.3-2.1-.8-4-2.5-1.5-1.3-2.5-3-2.8-3.5-.3-.5 0-.8.2-1 .2-.2.5-.6.8-.9.2-.3.3-.5.5-.8.2-.3.1-.6 0-.9-.1-.3-1.1-2.7-1.5-3.7-.4-1-.8-.9-1.1-.9h-.9c-.3 0-.9.1-1.4.6-.5.5-1.8 1.7-1.8 4.1s1.8 4.7 2 5c.3.3 3.5 5.4 8.5 7.5 1.2.5 2.1.8 2.8 1 .9.3 2.3.3 3.1.2 1-.1 3-1.2 3.4-2.3.4-1.1.4-2.1.3-2.3-.1-.2-.5-.4-1-.6Z"/></svg>',
-    location: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>',
+    email: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="13" y="23" width="94" height="74" rx="12" fill="none" stroke="#C5CDD7" stroke-width="8"/><path d="M17 34 L60 67 L103 34" fill="none" stroke="#C5CDD7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    whatsapp: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 10 A48 48 0 0 0 18 81 L12 108 L41 99 A48 48 0 1 0 60 10Z" fill="none" stroke="#C5CDD7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 35 C40 37 37 43 40 51 C46 66 59 79 75 83 C82 85 88 80 90 75 C91 72 88 69 84 67 L74 62 C71 60 68 62 66 65 L62 69 C54 66 49 61 46 54 L50 49 C52 46 51 43 49 40 L45 35Z" fill="#C5CDD7" stroke="#C5CDD7" stroke-width="3" stroke-linejoin="round"/></svg>',
+    location: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 110 C60 110 18 68 18 50 A42 42 0 1 1 102 50 C102 68 60 110 60 110 Z" fill="none" stroke="#C5CDD7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="50" r="15" fill="none" stroke="#C5CDD7" stroke-width="8"/></svg>',
     Instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>',
     YouTube: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>',
     LinkedIn: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3.5 9h3.4v11H3.5V9Zm5.5 0h3.3v1.5h.1a3.6 3.6 0 0 1 3.3-1.8c3.5 0 4.2 2.3 4.2 5.2V20h-3.5v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H9V9Z"/></svg>'
@@ -107,8 +111,8 @@ window.DEVOLUTION = {
   document.querySelectorAll('[data-email]').forEach((el) => {
     el.href = 'mailto:' + cfg.email;
     if (el.hasAttribute('data-email-text')) {
-      el.classList.add('contact-logo-link');
-      el.innerHTML = `${contactIcons.email}<span class="visually-hidden">Email ${cfg.email}</span>`;
+      el.classList.add('footer-email-link');
+      el.innerHTML = `<span class="footer-email-icon">${contactIcons.email}</span><span>${cfg.email}</span>`;
       el.setAttribute('aria-label', `Email ${cfg.email}`);
     }
   });
@@ -121,6 +125,19 @@ window.DEVOLUTION = {
     el.classList.add('contact-logo-link');
     el.innerHTML = `${contactIcons.whatsapp}<span class="visually-hidden">WhatsApp</span>`;
     el.setAttribute('aria-label', 'WhatsApp');
+    const item = el.closest('li');
+    if (item) {
+      item.classList.add('footer-whatsapp-item');
+      const phoneNumbers = document.createElement('span');
+      phoneNumbers.className = 'footer-phone-numbers';
+      cfg.phoneNumbers.forEach((phone) => {
+        const link = document.createElement('a');
+        link.href = phone.href;
+        link.textContent = phone.label;
+        phoneNumbers.append(link);
+      });
+      item.append(phoneNumbers);
+    }
   });
   document.querySelectorAll('[data-location]').forEach((el) => {
     el.href = cfg.mapUrl;

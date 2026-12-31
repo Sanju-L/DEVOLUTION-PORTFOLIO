@@ -406,10 +406,45 @@ body {
   border-color: rgba(104,199,188,.52) !important;
 }
 .site-footer .contact-logo-link { width: 48px; height: 48px; padding: .65rem; }
-.footer-social-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: 1rem; }
+.footer-social-row { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; margin-top: 1rem; }
 .footer-social-row > ul { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.footer-social-row > .footer-contact-icons { flex-direction: column; align-items: flex-start; gap: .65rem; }
 .site-footer .footer-contact-icons li + li { margin-top: 0; }
 .site-footer .footer-social-row a { transition: background-color .35s var(--ease) .04s, color .35s var(--ease) .04s, border-color .35s var(--ease) .04s, transform .35s var(--ease) .04s; }
+.footer-email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 48px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.footer-email-link:hover,
+.footer-email-link:focus-visible { color: var(--teal); }
+.footer-email-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  padding: .6rem;
+  place-items: center;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  background: rgba(255,255,255,.045);
+}
+.footer-email-icon svg { width: 100%; height: 100%; }
+.footer-email-link:hover .footer-email-icon,
+.footer-email-link:focus-visible .footer-email-icon { border-color: rgba(104,199,188,.52); }
+.footer-whatsapp-item { display: flex !important; align-items: center; gap: .7rem; }
+.footer-phone-numbers { display: flex; flex-direction: column; gap: .25rem; }
+.footer-phone-numbers a {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.footer-phone-numbers a:hover,
+.footer-phone-numbers a:focus-visible { color: var(--teal); }
 .footer-location-link {
   display: inline-flex;
   align-items: center;
@@ -419,10 +454,13 @@ body {
   text-decoration: none;
 }
 .footer-location-link svg {
-  width: 22px;
-  height: 22px;
-  flex: 0 0 22px;
-  color: var(--teal);
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  padding: .6rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  background: rgba(255,255,255,.045);
 }
 .footer-location-link span {
   max-width: 11rem;
@@ -431,6 +469,8 @@ body {
 }
 .footer-location-link:hover,
 .footer-location-link:focus-visible { color: var(--teal); }
+.footer-location-link:hover svg,
+.footer-location-link:focus-visible svg { border-color: rgba(104,199,188,.52); }
 .social-list { align-items: center; gap: .7rem; }
 .social-list a {
   display: grid;
