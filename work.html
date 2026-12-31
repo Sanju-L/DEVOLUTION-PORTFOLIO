@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — DEVOLUTION</title>
+  <meta name="description" content="Browse DEVOLUTION's project gallery: video editing, website development, posters &amp; thumbnails, and UI / UX design.">
+  <meta name="theme-color" content="#101D2C">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="DEVOLUTION — home">
+        <img class="brand-logo" src="assets/logo/devolution-mark.png" alt="" width="28" height="28">
+        <span class="brand-name">DEVOLUTION</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html" aria-current="page">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-dark btn-sm nav-cta" href="contact.html">Let's Talk</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Work</p>
+        <h1 class="h1" style="margin-top:1.6rem;max-width:12ch">Projects that speak for themselves.</h1>
+        <p class="lead">A gallery of video, web, graphic and interface projects. Filter by service and open any project for the full story.</p>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-top:1rem">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filters" role="group" aria-label="Filter projects by service">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+            <button class="filter-btn" type="button" data-filter="video-editing" aria-pressed="false">Video Editing</button>
+            <button class="filter-btn" type="button" data-filter="website-development" aria-pressed="false">Website Development</button>
+            <button class="filter-btn" type="button" data-filter="posters-thumbnails" aria-pressed="false">Posters &amp; Thumbnails</button>
+            <button class="filter-btn" type="button" data-filter="ui-ux-design" aria-pressed="false">UI / UX Design</button>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite"></p>
+        </div>
+
+        <div class="work-grid" id="workGrid"></div>
+        <noscript><p>Please enable JavaScript to view the project gallery.</p></noscript>
+
+        <div id="emptyState" hidden style="padding:4rem 0">
+          <p class="h3">No projects in this category yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy cta">
+      <div class="container reveal">
+        <p class="eyebrow">Your project next</p>
+        <h2 class="h1">Want to see your idea <em>here?</em></h2>
+        <div class="cta-actions">
+          <a class="btn btn-orange" href="contact.html">Start a Project
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline" href="services.html">Our services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="DEVOLUTION — home"><img class="brand-logo" src="assets/logo/devolution-logo.png" alt="DEVOLUTION" height="42"></a>
+          <span class="footer-tag">Develop and Evolve</span>
+          <p>A creative and digital freelancing studio for video, web, graphics and interface design.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#video-editing">Video Editing</a></li>
+            <li><a href="services.html#website-development">Website Development</a></li>
+            <li><a href="services.html#posters-thumbnails">Posters &amp; Thumbnails</a></li>
+            <li><a href="services.html#ui-ux-design">UI / UX Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <div class="footer-social-row">
+            <ul class="footer-contact-icons">
+              <li><a href="mailto:" data-email data-email-text></a></li>
+              <li><a href="#" data-whatsapp>WhatsApp</a></li>
+            </ul>
+            <ul class="social-list" data-socials></ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> DEVOLUTION. All rights reserved.</span>
+        <a href="#siteHeader">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

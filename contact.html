@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — DEVOLUTION</title>
+  <meta name="description" content="Contact DEVOLUTION to start a project: video editing, website development, posters &amp; thumbnails, or UI / UX design.">
+  <meta name="theme-color" content="#101D2C">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="DEVOLUTION — home">
+        <img class="brand-logo" src="assets/logo/devolution-mark.png" alt="" width="28" height="28">
+        <span class="brand-name">DEVOLUTION</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="btn btn-dark btn-sm nav-cta" href="contact.html">Let's Talk</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact-section">
+      <div class="container contact-layout">
+        <aside class="contact-aside">
+          <p class="eyebrow contact-eyebrow">Your next idea starts here</p>
+          <h1 class="contact-title">Good work begins with a <span class="accent-teal">conversation.</span></h1>
+          <p class="contact-lead">Tell us what you’re planning. We’ll help turn the first thought into a clear next step.</p>
+
+          <div class="contact-direct">
+            <a class="contact-email-link" href="mailto:" data-email>
+              <span class="contact-direct-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <span class="contact-direct-copy">
+                <span class="contact-method-label">Email us directly</span>
+                <span class="contact-method-value" data-email-address></span>
+              </span>
+              <svg class="contact-direct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="contact-whatsapp-link" href="#" data-whatsapp data-contact-card aria-label="Message DEVOLUTION on WhatsApp">
+              <svg class="whatsapp-brand-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="#25D366" d="M24 4a19 19 0 0 0-16.2 29L5 43l10.3-2.7A19 19 0 1 0 24 4Z"/><path fill="#fff" d="M33.8 28.6c-.5-.3-3-1.5-3.5-1.7-.5-.2-.8-.3-1.1.3-.3.5-1.3 1.7-1.6 2-.3.3-.6.4-1.1.1-.5-.3-2.1-.8-4-2.5-1.5-1.3-2.5-3-2.8-3.5-.3-.5 0-.8.2-1 .2-.2.5-.6.8-.9.2-.3.3-.5.5-.8.2-.3.1-.6 0-.9-.1-.3-1.1-2.7-1.5-3.7-.4-1-.8-.9-1.1-.9h-.9c-.3 0-.9.1-1.4.6-.5.5-1.8 1.7-1.8 4.1s1.8 4.7 2 5c.3.3 3.5 5.4 8.5 7.5 1.2.5 2.1.8 2.8 1 .9.3 2.3.3 3.1.2 1-.1 3-1.2 3.4-2.3.4-1.1.4-2.1.3-2.3-.1-.2-.5-.4-1-.6Z"/></svg>
+              <span>Let’s chat on WhatsApp</span>
+              <svg class="contact-direct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="contact-socials">
+            <h2 class="contact-social-title">Find us elsewhere</h2>
+            <ul class="social-list" data-socials></ul>
+          </div>
+          <p class="contact-signoff"><span aria-hidden="true"></span> Thoughtful ideas are always welcome.</p>
+        </aside>
+
+        <section class="form-card reveal" aria-labelledby="contactFormTitle">
+          <div class="form-heading">
+            <p class="form-kicker">A few details to get started</p>
+            <h2 id="contactFormTitle">What are you looking to create?</h2>
+            <p>Share the essentials. We’ll take it from there.</p>
+          </div>
+          <form id="enquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Full name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="name-error">
+                <span class="error-msg" id="name-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error">
+                <span class="error-msg" id="email-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="opt">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" aria-describedby="phone-error">
+                <span class="error-msg" id="phone-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="service">Service category *</label>
+                <select id="service" name="service" required aria-describedby="service-error">
+                  <option value="">Select a service</option>
+                  <option value="video-editing">Video Editing</option>
+                  <option value="website-development">Website Development</option>
+                  <option value="posters-thumbnails">Posters &amp; Thumbnails</option>
+                  <option value="ui-ux-design">UI / UX Design</option>
+                  <option value="multiple">More than one service</option>
+                </select>
+                <span class="error-msg" id="service-error" role="alert"></span>
+              </div>
+              <div class="field full">
+                <label for="message">Project brief *</label>
+                <textarea id="message" name="message" required placeholder="Tell us about your vision..." aria-describedby="message-error"></textarea>
+                <span class="error-msg" id="message-error" role="alert"></span>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="company_website">Leave this field empty</label>
+                <input id="company_website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button class="btn btn-dark" type="submit">Send your brief
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <p class="form-note">Your details are used only to reply to your enquiry.</p>
+            </div>
+            <div id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="DEVOLUTION — home"><img class="brand-logo" src="assets/logo/devolution-logo.png" alt="DEVOLUTION" height="42"></a>
+          <span class="footer-tag">Develop and Evolve</span>
+          <p>A creative and digital freelancing studio for video, web, graphics and interface design.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#video-editing">Video Editing</a></li>
+            <li><a href="services.html#website-development">Website Development</a></li>
+            <li><a href="services.html#posters-thumbnails">Posters &amp; Thumbnails</a></li>
+            <li><a href="services.html#ui-ux-design">UI / UX Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <div class="footer-social-row">
+            <ul class="footer-contact-icons">
+              <li><a href="mailto:" data-email data-email-text></a></li>
+              <li><a href="#" data-whatsapp>WhatsApp</a></li>
+            </ul>
+            <ul class="social-list" data-socials></ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> DEVOLUTION. All rights reserved.</span>
+        <a href="#siteHeader">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
